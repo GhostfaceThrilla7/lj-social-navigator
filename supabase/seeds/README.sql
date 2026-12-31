@@ -1,0 +1,6 @@
+-- =============================================================================
+-- Seed: README
+-- Scenario content is NOT seeded via SQL.
+-- Scenarios are TypeScript data objects in src/data/scenarios/
+-- and loaded by the scenario engine at runtime.
+-- =============================================================================
