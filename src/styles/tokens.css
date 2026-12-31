@@ -1,0 +1,35 @@
+/* =============================================================================
+   Design Tokens — warm storybook palette
+   ============================================================================= */
+:root {
+  /* Warm storybook palette */
+  --color-cream: #fdf6ec;
+  --color-warm-white: #fffdf9;
+  --color-sky: #aed4e6;
+  --color-sky-deep: #6ba8c4;
+  --color-sunshine: #f6c453;
+  --color-coral: #f08a5d;
+  --color-sage: #a8c686;
+  --color-lavender: #c9b6e4;
+  --color-text: #4a3f35;
+  --color-text-soft: #7a6f63;
+  --color-star: #f6c453;
+  --color-star-glow: #ffe08a;
+
+  /* Emotion colors */
+  --emotion-happy: #f6c453;
+  --emotion-nervous: #c9b6e4;
+  --emotion-confused: #aed4e6;
+  --emotion-sad: #8fa9c4;
+  --emotion-frustrated: #f08a5d;
+  --emotion-confident: #a8c686;
+
+  /* Spacing & touch */
+  --touch-target-min: 44px;
+  --radius-soft: 16px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-soft: 0 4px 16px rgba(74, 63, 53, 0.1);
+  --shadow-lift: 0 8px 24px rgba(74, 63, 53, 0.15);
+}
